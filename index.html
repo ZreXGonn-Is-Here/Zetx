@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#090910" />
+  <meta name="description" content="Personal portfolio Aldi / Zetx — gaming, donghua, hardware, and business." />
+  <title>ALDI / ZETX — Personal Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <header class="navbar">
+    <a class="brand" href="#home"><span class="brand-mark">Z</span><span>ZETX<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+    <nav id="navLinks">
+      <a href="#home">Home</a><a href="#favorites">Favorit</a><a href="#hobby">Hobi</a><a href="#business">Business</a><a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-status" href="#contact"><span></span> AVAILABLE TO CHAT</a>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-orb orb-one"></div><div class="hero-orb orb-two"></div>
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="eyebrow-line"></span> PERSONAL SPACE / 2026</div>
+        <p class="hero-small">WELCOME TO MY LITTLE WORLD</p>
+        <h1><span id="typingText"></span><span class="cursor">_</span></h1>
+        <h2>ALDI <span>/</span> ZETX</h2>
+        <p class="hero-description">Suka game, donghua, hardware, dan mencoba hal-hal baru. Nggak perlu banyak gaya, yang penting enjoy.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#favorites">Jelajahi Website <span>↘</span></a><a class="button button-ghost" href="#contact">Hubungi Gue</a></div>
+        <div class="hero-tags"><span>GAMING</span><i>✦</i><span>DONGHUA</span><i>✦</i><span>HARDWARE</span></div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="visual-frame"><div class="frame-corner top-left"></div><div class="frame-corner bottom-right"></div>
+          <img src="assets/images/profile-zetx.png" alt="Ilustrasi profil Aldi Zetx" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'" />
+          <div class="image-placeholder"><span class="placeholder-symbol">Z</span><span>PROFILE ARTWORK</span><small>profile-zetx.png</small></div>
+          <div class="visual-label"><span>01 / MAIN CHARACTER</span><span>✦ ZETX</span></div>
+        </div>
+        <div class="floating-card"><span class="pulse-dot"></span><div><small>CURRENT STATUS</small><strong>Just chilling.</strong></div></div>
+        <div class="hero-index">01<span>—</span>05</div>
+      </div>
+      <a class="scroll-hint" href="#favorites"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section favorites" id="favorites">
+      <div class="section-heading reveal"><div><p class="eyebrow">02 / WHAT I LIKE</p><h2>Hal yang <em>gue suka.</em></h2></div><p class="heading-note">Beberapa hal yang sering mengisi waktu luang gue.</p></div>
+      <div class="favorite-grid">
+        <article class="favorite-card reveal"><div class="card-image"><img src="assets/images/mobile-legends.png" alt="Mobile Legends" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="image-placeholder"><b>ML</b><small>mobile-legends.png</small></div><span class="image-number">01</span></div><div class="card-content"><div class="card-kicker">GAMES / MOBA</div><h3>Mobile Legends</h3><p>Game kompetitif yang seru buat mabar dan mengisi waktu luang.</p></div></article>
+        <article class="favorite-card reveal"><div class="card-image"><img src="assets/images/roblox.png" alt="Roblox" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="image-placeholder"><b>RBX</b><small>roblox.png</small></div><span class="image-number">02</span></div><div class="card-content"><div class="card-kicker">GAMES / SANDBOX</div><h3>Roblox</h3><p>Banyak dunia dan pengalaman berbeda yang bisa dijelajahi.</p></div></article>
+        <article class="favorite-card reveal"><div class="card-image"><img src="assets/images/donghua.png" alt="Donghua" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="image-placeholder"><b>仙</b><small>donghua.png</small></div><span class="image-number">03</span></div><div class="card-content"><div class="card-kicker">ANIMATION / CHINESE</div><h3>Donghua</h3><p>Sesepuh donghua ni bos demn 😋 Suka cerita cultivation dan dunia fantasi.</p></div></article>
+        <article class="favorite-card reveal"><div class="card-image"><img src="assets/images/anime.png" alt="Anime" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="image-placeholder"><b>アニメ</b><small>anime.png</small></div><span class="image-number">04</span></div><div class="card-content"><div class="card-kicker">ANIMATION / JAPANESE</div><h3>Anime</h3><p>Selain donghua, anime juga masuk daftar tontonan gue.</p></div></article>
+      </div>
+    </section>
+
+    <section class="section hobby" id="hobby">
+      <div class="hobby-layout"><div class="hobby-copy reveal"><p class="eyebrow">03 / MY HOBBY</p><h2>Ngulik sampai <em>paham.</em></h2><p>Gue suka bongkar dan rakit alat. Buat gue, hardware itu menarik karena kita bisa mengenal bagian-bagian di balik sebuah perangkat, mencoba, dan belajar dari prosesnya.</p><div class="skill-chips"><span>HARDWARE</span><span>ASSEMBLING</span><span>EXPLORING</span><span>TECH</span></div></div>
+        <div class="hobby-art reveal"><img src="assets/images/hardware.png" alt="Komponen hardware" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="image-placeholder"><b>HARDWARE LAB</b><small>hardware.png</small></div><div class="art-caption">TAKE IT APART. LEARN. BUILD IT.</div></div></div>
+    </section>
+
+    <section class="section business" id="business">
+      <div class="business-panel reveal"><div class="business-art"><img src="assets/images/business.png" alt="Ilustrasi bisnis" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><div class="image-placeholder"><b>BUSINESS MODE</b><small>business.png</small></div></div><div class="business-copy"><p class="eyebrow">04 / SIDE QUEST</p><h2>Business? <em>Gas aja.</em></h2><p>Gua juga suka berbisnis. Jualan ini itu jadi salah satu hal yang gue nikmati. Selalu ada pengalaman baru dari setiap hal yang dicoba.</p><button class="button button-primary" id="businessButton">Penasaran yaaa 😜 <span>↗</span></button><p class="business-secret" id="businessSecret" hidden>Waduh kepo banget 😜 Cerita pencapaiannya bakal gue tambahin di sini nanti!</p></div></div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="section-heading reveal"><div><p class="eyebrow">05 / SAY HELLO</p><h2>Gas ngobrol <em>aja.</em></h2></div><p class="heading-note">Mau ngobrol atau sekadar mampir? Silakan.</p></div>
+      <div class="contact-grid reveal"><div class="contact-card"><div class="contact-icon whatsapp">WA</div><div><h3>WhatsApp</h3><p>Kontak WhatsApp gw nih, kalau mau ngobrol gas aja.</p></div><a class="contact-link" id="whatsappLink" href="#" target="_blank" rel="noopener">Chat sekarang ↗</a></div><div class="contact-card"><div class="contact-icon tiktok">♪</div><div><h3>TikTok</h3><p>Nih TikTok gua, jangan lupa follow ya.</p></div><a class="contact-link" id="tiktokLink" href="#" target="_blank" rel="noopener">Kunjungi ↗</a></div></div>
+    </section>
+
+    <section class="quote-section"><img src="assets/images/motivation-bg.png" alt="" class="quote-bg" onerror="this.style.display='none'"><div class="quote-overlay"></div><div class="quote-content reveal"><p class="eyebrow">A THOUGHT TO KEEP</p><div class="quote-mark">“</div><blockquote>Kecantikan hanyalah paras daging di atas susunan tulang.</blockquote><p class="quote-author">— ALDI / ZETX</p></div></section>
+  </main>
+
+  <footer><a class="brand" href="#home"><span class="brand-mark">Z</span><span>ZETX<span class="brand-dot">.</span></span></a><p>Made with curiosity. © <span id="year"></span> Aldi / Zetx.</p><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
